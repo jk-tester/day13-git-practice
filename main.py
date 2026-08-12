@@ -1,3 +1,3 @@
 def hello():
-	return "hello Git"
+	return "hello GitHub Api"
 print(hello())
